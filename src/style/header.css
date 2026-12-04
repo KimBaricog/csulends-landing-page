@@ -46,3 +46,34 @@ header .nav a {
 header .nav a:hover {
   color: rgb(0, 110, 255);
 }
+@media (max-width: 768px) {
+  header {
+    height: 80px;
+    padding: 0 25px;
+  }
+
+  header img {
+    width: 180px;
+  }
+
+  header .nav {
+    gap: 20px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    height: 70px;
+    padding: 0 15px;
+  }
+
+  header img {
+    width: 130px;
+  }
+
+  header .nav {
+    gap: 10px;
+    font-size: 0.85rem;
+  }
+}
